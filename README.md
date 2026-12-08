@@ -1,12 +1,12 @@
 ## Welcome!
 
 This is the home page of this website.
-What is this site for? Glad you asked!
-This is a general Minecraft website with many useful tools, such as iamcal's enchant order tool.
+You can use this website to help guide you to make use of your older Mac Machines!
+I also show status of online services on some versions of Mac OS X / OS X / macOS!
 
-Latest Cape info? YEP!
+Click on Finder to start ->
+<img width="30==" height="32" alt="finder" src="https://github.com/user-attachments/assets/4e6ed81c-5bf5-4f85-869a-4c649e479b3c" />
 
-Drop in here to see if a cape is still obtainable / redeemable.
 
 Site by idoz61
 
