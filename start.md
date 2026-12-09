@@ -2,7 +2,7 @@
 
 Please note: If there is any loss of data caused from any programs mentioned on this site, YOU are responsible. By continuing you agree to this statement.
 
-<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/5e8a63d0-38c0-463d-95bd-3b550d58096c" /> OS X 10.8 Mountain Lion 
+[<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/5e8a63d0-38c0-463d-95bd-3b550d58096c" /> OS X 10.8 Mountain Lion ](https://itsidoz61.github.io/os/10.8.html)
 
 
 To Do:
