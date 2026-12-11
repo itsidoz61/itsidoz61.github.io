@@ -10,7 +10,7 @@ Click on Finder to start ->
 
 <img width="30" height="30" alt="Applications" src="https://github.com/user-attachments/assets/3a90696e-cc12-44c9-8c9f-eb368bcbda90" /> Software Archive
 
-
+Upload your own legacy Macintosh Games & Apps!
 
 Note: Mac OS X refers also to OS X and macOS.
 Site by idoz61
