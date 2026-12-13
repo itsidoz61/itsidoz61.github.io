@@ -10,6 +10,6 @@ With each version there may be different resolutions! Click on the resolution yo
 
 10.4 - [2160p60](https://itsidoz61.github.io/videos/media/OSX_10.4_4K_Upscale.mp4)
 
-10.5 & 10.6 - ND
+10.5 & 10.6 - [2160p60](https://itsidoz61.github.io/videos/media/OSX10.5-10.6_4K.mp4)
 
 Are you interested in fan-made intro videos for Mac OS X Lion 10.7 and OS X Mountain Lion 10.8?
