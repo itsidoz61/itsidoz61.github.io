@@ -1,0 +1,13 @@
+## Mac OS X Welcome Videos
+
+On this page you can find lots of Mac OS X Welcome Videos! We are never uploading any Welcome Videos for Mac OS 9 or 8.
+
+With each version there may be different resolutions! Click on the resolution you would like to see the video in.
+
+10.3 - 480p
+
+10.4 - ND
+
+10.5 & 10.6 - ND
+
+Are you interested in fan-made intro videos for Mac OS X Lion 10.7 and OS X Mountain Lion 10.8?
